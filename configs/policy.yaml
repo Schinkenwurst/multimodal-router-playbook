@@ -1,0 +1,32 @@
+models:
+  - name: gpt-4.1-mini
+    modalities: [text, image]
+    cost_per_1k_input: 0.15
+    cost_per_1k_output: 0.6
+    latency_ms_p50: 900
+    max_context: 128000
+    task_strengths: [ocr, chart, reasoning]
+
+  - name: qwen2.5-vl-72b-instruct
+    modalities: [text, image, video]
+    cost_per_1k_input: 0.09
+    cost_per_1k_output: 0.35
+    latency_ms_p50: 1600
+    max_context: 64000
+    task_strengths: [ocr, dense_caption, grounding]
+
+  - name: gemini-2.0-flash
+    modalities: [text, image, audio, video]
+    cost_per_1k_input: 0.11
+    cost_per_1k_output: 0.4
+    latency_ms_p50: 700
+    max_context: 1000000
+    task_strengths: [reasoning, transcription, long_context]
+
+  - name: llama-3.2-11b-vision
+    modalities: [text, image]
+    cost_per_1k_input: 0.03
+    cost_per_1k_output: 0.06
+    latency_ms_p50: 1100
+    max_context: 32000
+    task_strengths: [caption, grounding]
