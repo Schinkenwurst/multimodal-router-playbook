@@ -1,0 +1,3 @@
+{"modalities": ["text", "image"], "budget_cents": 2.0, "latency_sla_ms": 1200, "min_context": 32000, "task_tags": ["ocr"]}
+{"modalities": ["text", "video"], "budget_cents": 4.0, "latency_sla_ms": 2200, "min_context": 64000, "task_tags": ["grounding"]}
+{"modalities": ["text", "audio"], "budget_cents": 3.0, "latency_sla_ms": 1000, "min_context": 16000, "task_tags": ["transcription"]}
