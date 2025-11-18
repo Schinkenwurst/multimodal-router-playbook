@@ -62,3 +62,9 @@ mm-router --policy configs/policy.yaml --request-json '{"modalities":["text","im
 ## License
 
 MIT
+
+## Roadmap
+
+- Online policy adaptation from request outcomes
+- Provider-health-aware fallback rules
+- Per-task latency/cost analytics
