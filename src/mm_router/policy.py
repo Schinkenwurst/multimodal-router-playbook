@@ -53,7 +53,7 @@ def _score_model(model: ModelSpec, request: RequestSpec) -> tuple[float, list[st
         score += 0.6 + 0.2 * len(strength_hits)
         reasons.append(f"matches task strengths: {', '.join(sorted(strength_hits))}")
 
-    score += max(0.0, (request.budget_cents - cost_cents) / 10.0)
+    score += max(0.0, (request.budget_cents - cost_cents) / 9.0)
     score += max(0.0, (request.latency_sla_ms - model.latency_ms_p50) / 4000.0)
 
     return (round(score, 4), reasons)
